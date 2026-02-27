@@ -1,52 +1,52 @@
-# Weather Forecast App
+# Ứng Dụng Dự Báo Thời Tiết
 
-![Platform](https://img.shields.io/badge/Platform-Android-brightgreen.svg?color=00ADB5&style=for-the-badge)
-![Language](https://img.shields.io/badge/Language-Java-orange.svg?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Nền_tảng-Android-brightgreen.svg?color=00ADB5&style=for-the-badge)
+![Language](https://img.shields.io/badge/Ngôn_ngữ-Java-orange.svg?style=for-the-badge)
 ![API](https://img.shields.io/badge/API-OpenWeatherMap-blue.svg?style=for-the-badge)
-![License](https://img.shields.io/badge/License-Apache%202.0-red.svg?style=for-the-badge)
+![License](https://img.shields.io/badge/Giấy_phép-Apache%202.0-red.svg?style=for-the-badge)
 
-> Ung dung du bao thoi tiet Android duoc phat trien boi **Pham Le Ngoc Son**.
-
----
-
-## Gioi thieu
-
-**Weather Forecast App** la ung dung du bao thoi tiet tren nen tang Android, duoc thiet ke va phat trien boi **Pham Le Ngoc Son**. Ung dung cung cap thong tin thoi tiet chinh xac, cap nhat theo thoi gian thuc thong qua API cua OpenWeatherMap, voi giao dien dep mat va trai nghiem nguoi dung than thien.
+> Ứng dụng dự báo thời tiết Android được phát triển bởi **Phạm Lê Ngọc Sơn**.
 
 ---
 
-## Tinh nang chinh
+## Giới thiệu
 
-- **Thoi tiet hien tai**: Hien thi nhiet do, do am, ap suat khi quyen, toc do gio va mo ta tinh trang thoi tiet tai vi tri hien tai.
-- **Du bao 6 ngay**: Hien thi du bao thoi tiet chi tiet cho 6 ngay tiep theo voi cac thong tin nhiet do min/max, ap suat, gio va do am.
-- **Tim kiem thanh pho**: Ho tro tim kiem thoi tiet theo ten thanh pho bang cach nhap van ban hoac tim kiem bang giong noi (Voice Search).
-- **Dinh vi tu dong**: Su dung GPS de tu dong xac dinh vi tri nguoi dung va hien thi thoi tiet tuong ung.
-- **Lam moi du lieu**: Ho tro keo de lam moi (Swipe to Refresh) de cap nhat du lieu thoi tiet moi nhat.
-- **Hieu ung Splash Screen**: Man hinh chao voi hieu ung Lottie Animation dep mat.
-- **Tu dong cap nhat**: Tich hop tinh nang kiem tra va cap nhat phien ban moi cua ung dung tu Google Play.
-- **Ho tro da ngon ngu**: Ho tro hien thi ten ngay trong tuan bang nhieu ngon ngu (Tieng Anh, Tieng Duc, Tieng Tay Ban Nha, Tieng Phap).
-- **Giao dien toi hien dai**: Thiet ke theo phong cach Dark Theme voi tong mau teal (#00ADB5) va nen toi (#222831).
+**Ứng Dụng Dự Báo Thời Tiết** là ứng dụng dự báo thời tiết trên nền tảng Android, được thiết kế và phát triển bởi **Phạm Lê Ngọc Sơn**. Ứng dụng cung cấp thông tin thời tiết chính xác, cập nhật theo thời gian thực thông qua API của OpenWeatherMap, với giao diện đẹp mắt và trải nghiệm người dùng thân thiện.
 
 ---
 
-## Cong nghe su dung
+## Tính năng chính
 
-| Thanh phan | Chi tiet |
+- **Thời tiết hiện tại**: Hiển thị nhiệt độ, độ ẩm, áp suất khí quyển, tốc độ gió và mô tả tình trạng thời tiết tại vị trí hiện tại.
+- **Dự báo 6 ngày**: Hiển thị dự báo thời tiết chi tiết cho 6 ngày tiếp theo với các thông tin nhiệt độ thấp nhất/cao nhất, áp suất, gió và độ ẩm.
+- **Tìm kiếm thành phố**: Hỗ trợ tìm kiếm thời tiết theo tên thành phố bằng cách nhập văn bản hoặc tìm kiếm bằng giọng nói (Voice Search).
+- **Định vị tự động**: Sử dụng GPS để tự động xác định vị trí người dùng và hiển thị thời tiết tương ứng.
+- **Làm mới dữ liệu**: Hỗ trợ kéo để làm mới (Swipe to Refresh) để cập nhật dữ liệu thời tiết mới nhất.
+- **Hiệu ứng Màn hình chào**: Màn hình chào với hiệu ứng Lottie Animation đẹp mắt.
+- **Tự động cập nhật**: Tích hợp tính năng kiểm tra và cập nhật phiên bản mới của ứng dụng từ Google Play.
+- **Hỗ trợ đa ngôn ngữ**: Hỗ trợ hiển thị tên ngày trong tuần bằng nhiều ngôn ngữ (Tiếng Anh, Tiếng Đức, Tiếng Tây Ban Nha, Tiếng Pháp).
+- **Giao diện tối hiện đại**: Thiết kế theo phong cách Dark Theme với tông màu teal (#00ADB5) và nền tối (#222831).
+
+---
+
+## Công nghệ sử dụng
+
+| Thành phần | Chi tiết |
 |---|---|
-| **Ngon ngu** | Java 8 |
-| **Nen tang** | Android (Min SDK 19 - Android 4.4+) |
+| **Ngôn ngữ** | Java 8 |
+| **Nền tảng** | Android (Min SDK 19 - Android 4.4+) |
 | **Target SDK** | 33 (Android 13) |
-| **Build Tool** | Gradle 7.4.2 |
-| **Giao dien** | Material Components, View Binding |
-| **Mang** | Volley HTTP Library |
-| **Vi tri** | Google Play Services Location |
-| **Animation** | Lottie Animation |
-| **UI Components** | Android SpinKit (Loading), SDP (Responsive Size) |
+| **Công cụ Build** | Gradle 7.4.2 |
+| **Giao diện** | Material Components, View Binding |
+| **Mạng** | Thư viện Volley HTTP |
+| **Vị trí** | Google Play Services Location |
+| **Hoạt ảnh** | Lottie Animation |
+| **Thành phần giao diện** | Android SpinKit (Hiệu ứng tải), SDP (Kích thước tương thích) |
 | **API** | OpenWeatherMap One Call API 3.0 |
 
 ---
 
-## Cau truc du an
+## Cấu trúc dự án
 
 ```
 Weather-App/
@@ -55,172 +55,171 @@ Weather-App/
 |   |   |-- main/
 |   |   |   |-- java/com/aniketjain/weatherapp/
 |   |   |   |   |-- adapter/
-|   |   |   |   |   |-- DaysAdapter.java          # Adapter cho danh sach du bao theo ngay
+|   |   |   |   |   |-- DaysAdapter.java          # Bộ điều hợp cho danh sách dự báo theo ngày
 |   |   |   |   |-- location/
-|   |   |   |   |   |-- CityFinder.java            # Xac dinh ten thanh pho tu toa do GPS
-|   |   |   |   |   |-- LocationCord.java          # Luu tru toa do va API key
+|   |   |   |   |   |-- CityFinder.java            # Xác định tên thành phố từ tọa độ GPS
+|   |   |   |   |   |-- LocationCord.java          # Lưu trữ tọa độ và khóa API
 |   |   |   |   |-- network/
-|   |   |   |   |   |-- InternetConnectivity.java  # Kiem tra ket noi mang
+|   |   |   |   |   |-- InternetConnectivity.java  # Kiểm tra kết nối mạng
 |   |   |   |   |-- toast/
-|   |   |   |   |   |-- Toaster.java               # Hien thi thong bao tuy chinh
+|   |   |   |   |   |-- Toaster.java               # Hiển thị thông báo tùy chỉnh
 |   |   |   |   |-- update/
-|   |   |   |   |   |-- UpdateUI.java              # Cap nhat giao dien va dich ngon ngu
+|   |   |   |   |   |-- UpdateUI.java              # Cập nhật giao diện và dịch ngôn ngữ
 |   |   |   |   |-- url/
-|   |   |   |   |   |-- URL.java                   # Xay dung URL goi API
-|   |   |   |   |-- HomeActivity.java              # Man hinh chinh hien thi thoi tiet
-|   |   |   |   |-- SplashScreen.java              # Man hinh chao ung dung
+|   |   |   |   |   |-- URL.java                   # Xây dựng URL gọi API
+|   |   |   |   |-- HomeActivity.java              # Màn hình chính hiển thị thời tiết
+|   |   |   |   |-- SplashScreen.java              # Màn hình chào ứng dụng
 |   |   |   |-- res/
-|   |   |   |   |-- layout/                        # Cac file giao dien XML
-|   |   |   |   |-- drawable/                      # Hinh anh va icon thoi tiet
-|   |   |   |   |-- values/                        # Chuoi, mau sac, kieu dang
-|   |   |   |   |-- values-de/                     # Ho tro tieng Duc
-|   |   |   |   |-- values-es/                     # Ho tro tieng Tay Ban Nha
-|   |   |   |   |-- values-fr/                     # Ho tro tieng Phap
+|   |   |   |   |-- layout/                        # Các tệp giao diện XML
+|   |   |   |   |-- drawable/                      # Hình ảnh và biểu tượng thời tiết
+|   |   |   |   |-- values/                        # Chuỗi, màu sắc, kiểu dáng
+|   |   |   |   |-- values-de/                     # Hỗ trợ Tiếng Đức
+|   |   |   |   |-- values-es/                     # Hỗ trợ Tiếng Tây Ban Nha
+|   |   |   |   |-- values-fr/                     # Hỗ trợ Tiếng Pháp
 |   |   |   |-- AndroidManifest.xml
-|   |-- build.gradle                               # Cau hinh build ung dung
-|-- build.gradle                                   # Cau hinh build project
-|-- settings.gradle                                # Cai dat project
-|-- LICENSE                                        # Giay phep Apache 2.0
-|-- README.md                                      # Tai lieu du an
+|   |-- build.gradle                               # Cấu hình build ứng dụng
+|-- build.gradle                                   # Cấu hình build dự án
+|-- settings.gradle                                # Cài đặt dự án
+|-- LICENSE                                        # Giấy phép Apache 2.0
+|-- README.md                                      # Tài liệu dự án
 ```
 
 ---
 
-## Yeu cau he thong
+## Yêu cầu hệ thống
 
-- **Android**: Phien ban 4.4 (KitKat, API 19) tro len
-- **RAM**: Toi thieu 1GB
-- **Bo nho**: Toi thieu 20MB dung luong trong
-- **Ket noi mang**: Can ket noi Internet (WiFi hoac 4G/5G) de tai du lieu thoi tiet
-- **Quyen truy cap**: Vi tri (GPS), Internet
+- **Android**: Phiên bản 4.4 (KitKat, API 19) trở lên
+- **RAM**: Tối thiểu 1GB
+- **Bộ nhớ**: Tối thiểu 20MB dung lượng trống
+- **Kết nối mạng**: Cần kết nối Internet (WiFi hoặc 4G/5G) để tải dữ liệu thời tiết
+- **Quyền truy cập**: Vị trí (GPS), Internet
 
 ---
 
-## Huong dan cai dat va su dung
+## Hướng dẫn cài đặt và sử dụng
 
-### Buoc 1: Clone du an
+### Bước 1: Clone dự án
 
 ```bash
 git clone https://github.com/sonpln/Weather-App.git
 ```
 
-### Buoc 2: Tao API Key
+### Bước 2: Tạo khóa API
 
-1. Truy cap trang web [OpenWeatherMap](https://openweathermap.org/).
-2. Dang ky tai khoan mien phi.
-3. Vao muc **API Keys** de tao mot API Key moi.
-4. Dang ky su dung [One Call API 3.0](https://openweathermap.org/api/one-call-3).
+1. Truy cập trang web [OpenWeatherMap](https://openweathermap.org/).
+2. Đăng ký tài khoản miễn phí.
+3. Vào mục **API Keys** để tạo một khóa API mới.
+4. Đăng ký sử dụng [One Call API 3.0](https://openweathermap.org/api/one-call-3).
 
-### Buoc 3: Cau hinh API Key
+### Bước 3: Cấu hình khóa API
 
-Mo file `app/src/main/java/com/aniketjain/weatherapp/location/LocationCord.java` va thay the API Key:
+Mở tệp `app/src/main/java/com/aniketjain/weatherapp/location/LocationCord.java` và thay thế khóa API:
 
 ```java
-public final static String API_KEY = "YOUR_API_KEY_HERE";
+public final static String API_KEY = "KHÓA_API_CỦA_BẠN";
 ```
 
-### Buoc 4: Build va chay ung dung
+### Bước 4: Build và chạy ứng dụng
 
-1. Mo du an bang **Android Studio** (phien ban Arctic Fox tro len).
-2. Doi Gradle dong bo xong.
-3. Ket noi thiet bi Android hoac su dung Android Emulator.
-4. Nhan **Run** (Shift + F10) de build va cai dat ung dung.
+1. Mở dự án bằng **Android Studio** (phiên bản Arctic Fox trở lên).
+2. Đợi Gradle đồng bộ xong.
+3. Kết nối thiết bị Android hoặc sử dụng Android Emulator.
+4. Nhấn **Run** (Shift + F10) để build và cài đặt ứng dụng.
 
 ---
 
-## API duoc su dung
+## API được sử dụng
 
 ### OpenWeatherMap One Call API 3.0
 
-- **URL goc**: `https://api.openweathermap.org/data/2.5/onecall`
-- **Tham so**:
-  - `lat`, `lon`: Toa do vi tri
-  - `appid`: API Key
-  - `exclude`: Loai tru du lieu khong can (vd: `minutely`)
+- **URL gốc**: `https://api.openweathermap.org/data/2.5/onecall`
+- **Tham số**:
+  - `lat`, `lon`: Tọa độ vị trí
+  - `appid`: Khóa API
+  - `exclude`: Loại trừ dữ liệu không cần (ví dụ: `minutely`)
 
-### Du lieu API cung cap
+### Dữ liệu API cung cấp
 
-| Du lieu | Mo ta |
+| Dữ liệu | Mô tả |
 |---|---|
-| Current Weather | Thoi tiet hien tai (nhiet do, do am, ap suat, gio) |
-| Daily Forecast | Du bao theo ngay (toi da 8 ngay) |
-| Hourly Forecast | Du bao theo gio (toi da 48 gio) |
-| Weather Alerts | Canh bao thoi tiet quoc gia |
+| Thời tiết hiện tại | Nhiệt độ, độ ẩm, áp suất, gió tại thời điểm hiện tại |
+| Dự báo theo ngày | Dự báo thời tiết theo ngày (tối đa 8 ngày) |
+| Dự báo theo giờ | Dự báo thời tiết theo giờ (tối đa 48 giờ) |
+| Cảnh báo thời tiết | Cảnh báo thời tiết cấp quốc gia |
 
 ---
 
-## Quyen truy cap (Permissions)
+## Quyền truy cập
 
-| Quyen | Muc dich |
+| Quyền | Mục đích |
 |---|---|
-| `INTERNET` | Ket noi mang de tai du lieu thoi tiet |
-| `ACCESS_NETWORK_STATE` | Kiem tra trang thai ket noi mang |
-| `ACCESS_FINE_LOCATION` | Xac dinh vi tri chinh xac bang GPS |
-| `ACCESS_COARSE_LOCATION` | Xac dinh vi tri gan dung bang mang |
+| `INTERNET` | Kết nối mạng để tải dữ liệu thời tiết |
+| `ACCESS_NETWORK_STATE` | Kiểm tra trạng thái kết nối mạng |
+| `ACCESS_FINE_LOCATION` | Xác định vị trí chính xác bằng GPS |
+| `ACCESS_COARSE_LOCATION` | Xác định vị trí gần đúng bằng mạng |
 
 ---
 
-## Thu vien phu thuoc (Dependencies)
+## Thư viện phụ thuộc
 
-| Thu vien | Phien ban | Muc dich |
+| Thư viện | Phiên bản | Mục đích |
 |---|---|---|
-| AndroidX AppCompat | 1.6.1 | Tuong thich nguoc giao dien |
-| Material Components | 1.9.0 | Thanh phan giao dien Material Design |
-| ConstraintLayout | 2.1.4 | Bo cuc giao dien linh hoat |
-| Volley | 1.2.1 | Goi HTTP request lay du lieu JSON |
-| Play Services Location | 21.0.1 | Dich vu vi tri GPS |
-| Lottie | 5.2.0 | Hieu ung animation cho Splash Screen |
-| Android SpinKit | 1.4.0 | Hieu ung loading tuy chinh |
-| SwipeRefreshLayout | 1.1.0 | Keo de lam moi du lieu |
-| SDP | 1.1.0 | Kich thuoc responsive cho nhieu man hinh |
-| Play Core | 1.10.3 | Tu dong cap nhat ung dung |
-| MultiDex | 2.0.1 | Ho tro nhieu file DEX |
+| AndroidX AppCompat | 1.6.1 | Tương thích ngược giao diện |
+| Material Components | 1.9.0 | Thành phần giao diện Material Design |
+| ConstraintLayout | 2.1.4 | Bố cục giao diện linh hoạt |
+| Volley | 1.2.1 | Gửi yêu cầu HTTP lấy dữ liệu JSON |
+| Play Services Location | 21.0.1 | Dịch vụ vị trí GPS |
+| Lottie | 5.2.0 | Hiệu ứng hoạt ảnh cho Màn hình chào |
+| Android SpinKit | 1.4.0 | Hiệu ứng tải tùy chỉnh |
+| SwipeRefreshLayout | 1.1.0 | Kéo để làm mới dữ liệu |
+| SDP | 1.1.0 | Kích thước tương thích cho nhiều màn hình |
+| Play Core | 1.10.3 | Tự động cập nhật ứng dụng |
+| MultiDex | 2.0.1 | Hỗ trợ nhiều tệp DEX |
 
 ---
 
-## Thiet ke giao dien
+## Thiết kế giao diện
 
-- **Theme**: Dark Mode
-- **Mau nen chinh**: `#222831`
-- **Mau chu**: `#EEEEEE`
-- **Mau nhan (Accent)**: `#00ADB5` (Teal)
-- **Font chu**: KoHo Regular
-- **Huong man hinh**: Chi ho tro doc (Portrait)
-- **Responsive**: Su dung thu vien SDP de tuong thich nhieu kich thuoc man hinh
+- **Chủ đề**: Chế độ tối (Dark Mode)
+- **Màu nền chính**: `#222831`
+- **Màu chữ**: `#EEEEEE`
+- **Màu nhấn**: `#00ADB5` (Teal)
+- **Phông chữ**: KoHo Regular
+- **Hướng màn hình**: Chỉ hỗ trợ dọc (Portrait)
+- **Tương thích**: Sử dụng thư viện SDP để tương thích nhiều kích thước màn hình
 
 ---
 
-## Phien ban
+## Phiên bản
 
-| Phien ban | Ma phien ban | Ghi chu |
+| Phiên bản | Mã phiên bản | Ghi chú |
 |---|---|---|
-| 1.0.5 | 5 | Phien ban hien tai |
+| 1.0.5 | 5 | Phiên bản hiện tại |
 
 ---
 
-## Tac gia
+## Tác giả
 
-**Pham Le Ngoc Son**
+**Phạm Lê Ngọc Sơn**
 
-- Du an nay duoc thiet ke, phat trien va bao tri boi Pham Le Ngoc Son.
-- Moi thac mac hoac dong gop, vui long lien he qua GitHub.
+- Dự án này được thiết kế, phát triển và bảo trì bởi Phạm Lê Ngọc Sơn.
+- Mọi thắc mắc hoặc đóng góp, vui lòng liên hệ qua GitHub.
 
 ---
 
-## Giay phep
+## Giấy phép
 
 ```
-Copyright 2024 Pham Le Ngoc Son
+Bản quyền 2024 Phạm Lê Ngọc Sơn
 
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
+Được cấp phép theo Giấy phép Apache, Phiên bản 2.0 ("Giấy phép");
+bạn không được sử dụng tệp này trừ khi tuân thủ Giấy phép.
+Bạn có thể lấy bản sao Giấy phép tại
 
     http://www.apache.org/licenses/LICENSE-2.0
 
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+Trừ khi được yêu cầu bởi luật hiện hành hoặc được đồng ý bằng văn bản,
+phần mềm được phân phối theo Giấy phép được phân phối trên CƠ SỞ "NGUYÊN TRẠNG",
+KHÔNG CÓ BẢO ĐẢM HOẶC ĐIỀU KIỆN DƯỚI BẤT KỲ HÌNH THỨC NÀO, dù rõ ràng hay ngụ ý.
+Xem Giấy phép để biết các quyền và giới hạn cụ thể theo Giấy phép.
 ```
